@@ -1,0 +1,8 @@
+{
+  "name": "Kabab Adda Naati Style",
+  "description": "Authentic North Indian and Naati Style non-veg restaurant with AI-powered creative studio.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
